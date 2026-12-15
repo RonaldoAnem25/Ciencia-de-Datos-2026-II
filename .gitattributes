@@ -1,0 +1,2 @@
+datos/originales/*.csv -text
+*.R text eol=lf
